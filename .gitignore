@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+*.log
+logs/
+coverage/
+.DS_Store
+*.tsbuildinfo
+prisma/*.db
+prisma/migrations/*/migration_lock.toml
+.vscode/
+.idea/
